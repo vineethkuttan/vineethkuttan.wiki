@@ -1,10 +1,10 @@
 Welcome to the vineethkuttan wiki!
 
 Tools:
-i)https://devdocs.io/cpp/
-ii)https://coliru.stacked-crooked.com/
+- https://devdocs.io/cpp/
+- https://coliru.stacked-crooked.com/
 
 Articles to read
-i)https://iamsorush.com/posts/shared-pointer-cpp/
-ii)https://isocpp.org/wiki/faq/misc-technical-issues#macros-with-if
+- https://iamsorush.com/posts/shared-pointer-cpp/
+- https://isocpp.org/wiki/faq/misc-technical-issues#macros-with-if
 
